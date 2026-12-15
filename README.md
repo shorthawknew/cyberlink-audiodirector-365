@@ -74,3 +74,4 @@ Yes. Select the image in the project list and choose Verify Image to run a check
 Cyberlink Audiodirector 365 is a product name of its respective vendor. Blu-ray Disc, DVD and AVCHD are trademarks of their respective owners. Feature availability and version numbering described here refer to the releases listed above.
 
 <!-- m:642285ca38 -->
+
